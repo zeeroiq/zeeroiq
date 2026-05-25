@@ -104,8 +104,8 @@ If you are scanning my GitHub, look for the through-line: backend craft, product
 
 <div align="center">
 
-![Shrikant's GitHub stats](https://github-readme-stats.vercel.app/api?username=zeeroiq&show_icons=true&theme=transparent&hide_border=true)
+![Shrikant's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zeeroiq&theme=github)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zeeroiq&layout=compact&theme=transparent&hide_border=true)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zeeroiq&theme=github)
 
 </div>
