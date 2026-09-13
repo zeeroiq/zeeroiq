@@ -41,7 +41,7 @@ I am a Senior Software Engineer and Architect specializing in **Agentic AI Syste
     </td>
     <td width="50%" valign="top">
       <h3 align="left"><a href="https://github.com/zeeroiq/less-is-more">🎯 Less is More</a></h3>
-      <p>A portable, adapter-based framework that injects "lazy senior developer" and <strong>YAGNI constraints</strong> directly into any AI agent's context window to eliminate over-engineering, unnecessary abstractions, and code bloat.</p>
+      <p>Experimental project for portable, adapter-based framework that injects "lazy senior developer" and <strong>YAGNI constraints</strong> directly into any AI agent's context window to eliminate over-engineering, unnecessary abstractions, and code bloat.</p>
       <p>
         <img src="https://img.shields.io/badge/Context_Engineering-Guardrails-orange?style=flat-square" alt="Context Engineering">
         <img src="https://img.shields.io/badge/YAGNI-Philosophy-green?style=flat-square" alt="YAGNI">
